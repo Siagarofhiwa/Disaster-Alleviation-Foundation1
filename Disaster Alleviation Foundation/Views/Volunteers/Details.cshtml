@@ -1,0 +1,31 @@
+﻿@model Disaster_Alleviation_Foundation.Models.Volunteer
+
+@{
+    ViewData["Title"] = "Volunteer Details";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div class="card shadow-sm">
+    <div class="card-header bg-primary text-white">
+        <h4>Volunteer: @Model.FullName</h4>
+    </div>
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-3">Skills</dt>
+            <dd class="col-sm-9">@Model.Skills</dd>
+
+            <dt class="col-sm-3">Availability</dt>
+            <dd class="col-sm-9">@Model.Availability</dd>
+
+            <dt class="col-sm-3">Contact</dt>
+            <dd class="col-sm-9">@Model.Email</dd>
+        </dl>
+    </div>
+    <div class="card-footer">
+        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+        <a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edit</a>
+        <a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Delete</a>
+    </div>
+</div>
+

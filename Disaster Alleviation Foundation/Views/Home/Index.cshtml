@@ -1,0 +1,73 @@
+﻿@{
+    ViewData["Title"] = "Disaster Alleviation Foundation";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4">Disaster Alleviation Foundation</h1>
+    <p class="text-center text-muted">Manage donations, volunteers, and incident reports to support relief efforts.</p>
+
+    <div class="row mt-5">
+        <!-- Donations Card -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 rounded-3 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-box-seam display-4 text-primary"></i>
+                    <h5 class="card-title mt-3">Donations</h5>
+                    <p class="card-text">Track and manage food, clothing, and medical supply donations.</p>
+                    <a class="btn btn-primary" asp-controller="Donations" asp-action="Index">Manage Donations</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Volunteers Card -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 rounded-3 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-people-fill display-4 text-success"></i>
+                    <h5 class="card-title mt-3">Volunteers</h5>
+                    <p class="card-text">Register volunteers, track skills, and assign tasks.</p>
+                    <a class="btn btn-success" asp-controller="Volunteers" asp-action="Index">Manage Volunteers</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Incident Reports Card -->
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg border-0 rounded-3 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-exclamation-triangle-fill display-4 text-danger"></i>
+                    <h5 class="card-title mt-3">Incident Reports</h5>
+                    <p class="card-text">Submit and view reports of disasters or emergencies.</p>
+                    <a class="btn btn-danger" asp-controller="IncidentReports" asp-action="Index">Report Incidents</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Resources Card -->
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-lg border-0 rounded-3 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-archive-fill display-4 text-warning"></i>
+                    <h5 class="card-title mt-3">Resource Management</h5>
+                    <p class="card-text">Allocate and distribute resources to affected areas.</p>
+                    <a class="btn btn-warning text-white" asp-controller="Resources" asp-action="Index">Manage Resources</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Reports & Analytics Card -->
+        <div class="col-md-6 mb-4">
+            <div class="card shadow-lg border-0 rounded-3 h-100">
+                <div class="card-body text-center">
+                    <i class="bi bi-graph-up-arrow display-4 text-info"></i>
+                    <h5 class="card-title mt-3">Reports & Analytics</h5>
+                    <p class="card-text">View reports and insights to support better decision-making.</p>
+                    <a class="btn btn-info text-white" asp-controller="Reports" asp-action="Index">View Reports</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

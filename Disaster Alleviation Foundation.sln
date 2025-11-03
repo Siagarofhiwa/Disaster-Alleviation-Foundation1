@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Disaster Alleviation Foundation", "Disaster Alleviation Foundation\Disaster Alleviation Foundation.csproj", "{C52B2795-FFA1-4E90-A9E8-1346B5E88852}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Disaster_Alleviation_Foundation.Tests", "Disaster_Alleviation_Foundation.Tests\Disaster_Alleviation_Foundation.Tests.csproj", "{86C42BD3-9256-492C-879A-7ED0D5298689}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C52B2795-FFA1-4E90-A9E8-1346B5E88852}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C52B2795-FFA1-4E90-A9E8-1346B5E88852}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C52B2795-FFA1-4E90-A9E8-1346B5E88852}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C52B2795-FFA1-4E90-A9E8-1346B5E88852}.Release|Any CPU.Build.0 = Release|Any CPU
+		{86C42BD3-9256-492C-879A-7ED0D5298689}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{86C42BD3-9256-492C-879A-7ED0D5298689}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{86C42BD3-9256-492C-879A-7ED0D5298689}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{86C42BD3-9256-492C-879A-7ED0D5298689}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA1A91B6-EACC-47D6-B334-09CE49E65D45}
+	EndGlobalSection
+EndGlobal
